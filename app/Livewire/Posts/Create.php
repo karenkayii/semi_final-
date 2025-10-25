@@ -4,18 +4,18 @@ namespace App\Livewire\Posts;
 
 use Livewire\Component;
 use App\Models\Post;
-
+use Illuminate\Support\Facades\Auth;
 class Create extends Component
 {
     public $title;
     public $content;
     public $status = 'Active';
-    public $author; 
+    //public $author;
 
     protected $rules = [
         'title' => 'required|string|max:255',
         'content' => 'required|string',
-        'author' => 'required|string|max:100',
+       // 'author' => 'required|string|max:100',
     ];
 
     public function save()
@@ -26,7 +26,7 @@ class Create extends Component
             'title' => $this->title,
             'content' => $this->content,
             'status' => $this->status,
-            'author' => $this->author,
+            'user_id' => Auth::id(),
         ]);
 
         session()->flash('message', 'Post created successfully.');

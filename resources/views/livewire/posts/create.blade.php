@@ -19,11 +19,11 @@
                       placeholder="Enter post content"></textarea>
             @error('content') <span class="text-red-500 text-sm">{{ $message }}</span> @enderror
         </div>
-        <div class="mb-4">
+        {{-- <div class="mb-4">
   <label for="author" class="block text-gray-700 font-semibold">Author</label>
   <input type="text" id="author" wire:model="author" class="border rounded w-full p-2" placeholder="Enter author name">
   @error('author') <span class="text-red-500 text-sm">{{ $message }}</span> @enderror
-</div>
+</div> --}}
 
 
         <!-- Buttons -->
@@ -31,7 +31,7 @@
             <a href="{{ route('posts.index') }}" class="text-gray-600 hover:underline">← Back</a>
 
             <button type="submit"
-                    class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">
+                    class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">
                 Save Post
             </button>
         </div>

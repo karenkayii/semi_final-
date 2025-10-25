@@ -3,7 +3,7 @@
     <td class="p-2">{{ $post->title }}</td>
     <td class="p-2">{{ $post->content }}</td>
      <td class="border px-4 py-2">
-            {{ $post->author ?? 'Unknown' }}
+            {{ $post->user?->name ?? 'Unknown' }}
     <td class="p-2">
         {{ $post->is_archived ? 'Archived' : 'Active' }}
     </td>

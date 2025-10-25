@@ -12,7 +12,6 @@ class Post extends Model
     protected $fillable = [
         'title',
         'content',
-        'author',
         'is_archived',
         'user_id',
     ];
